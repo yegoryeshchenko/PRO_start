@@ -77,18 +77,22 @@ class Product:
             return NotImplemented
         if self != other:
             raise ValueError("Не можна об'єднати несумісні товари")
-        return Product(self._name, self._price, self._quantity + other._quantity, self._category)
+        self.set_quantity(self._quantity + other._quantity)
+        return self
 
     def __mul__(self, number: int) -> "Product":
         if not isinstance(number, int):
             return NotImplemented
-        return Product(self._name, self._price, self._quantity * number, self._category)
+        self.set_quantity(self._quantity * number)
+        return self
 
 
 if __name__ == "__main__":
     a = Product("Ноутбук", 1000, 5, "electronics")
     b = Product("Ноутбук", 1000, 3, "electronics")
+    print(f"Значення а до додавання: a = {a}")
     print(a + b)
+    print(f"Значення а до множення: a = {a}")
     print(a * 2)
     a.decrease_stock(2)
     print(a, a.calculate_total_value())
