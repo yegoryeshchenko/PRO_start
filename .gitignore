@@ -21,6 +21,7 @@ env/
 
 # IDEs
 .idea/
+*.iml
 .vscode/
 *.swp
 
