@@ -1,0 +1,15 @@
+========== SALES ANALYTICS ==========
+Total sales: 167
+Total revenue: 72640.00
+Average check: 620.85
+
+Most popular product: Notebook
+Highest revenue category: Electronics
+
+Top 5 products:
+1. Smartphone - 27200.00
+2. Laptop - 19000.00
+3. Headphones - 4950.00
+4. Bookshelf - 4860.00
+5. Desk - 4800.00
+=====================================
