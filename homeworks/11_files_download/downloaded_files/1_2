@@ -1,0 +1,16 @@
+{
+  "args": {},
+  "headers": {
+    "Accept": "*/*",
+    "Accept-Encoding": "gzip, deflate, zstd",
+    "Host": "httpbin.org",
+    "User-Agent": "python-requests/2.34.2"
+  },
+  "method": "GET",
+  "origin": "185.133.108.130",
+  "url": "https://httpbin.org/delay/2",
+  "data": "",
+  "files": {},
+  "form": {},
+  "json": null
+}
