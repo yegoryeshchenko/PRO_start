@@ -26,6 +26,5 @@ async def main(urls: list[str]):
     await gather(*[download_page(url) for url in urls])
 
 
-
 if __name__ == "__main__":
     asyncio.run(main(url_list))
